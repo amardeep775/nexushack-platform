@@ -149,7 +149,7 @@ nexushack-platform/
 ### 1. Clone & Install Dependencies
 
 ```bash
-git clone <your-github-repo-url>
+git clone https://github.com/amardeep775/nexushack-platform.git
 cd nexushack-platform
 npm run install:all
 ```
@@ -272,8 +272,11 @@ In production, Express automatically serves the built Vite bundle from `client/d
 ## GitHub
 
 ```bash
+# Repository
+# https://github.com/amardeep775/nexushack-platform
+
 # Clone the repository
-git clone <your-github-repo-url>
+git clone https://github.com/amardeep775/nexushack-platform.git
 cd nexushack-platform
 
 # Push local changes to main
